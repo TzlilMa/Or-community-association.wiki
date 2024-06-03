@@ -74,3 +74,11 @@ testing | 14 | all
 </body>
 
 </html>
+
+
+
+<img width="512" alt="timeline3" src="https://github.com/TzlilMa/Or-community-association/assets/74896694/502ce0ab-36cd-40be-921c-65adf5c76ac1">
+
+
+
+Critical path: log in and sign up, change user settings, testing. 
