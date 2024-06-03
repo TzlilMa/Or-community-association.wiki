@@ -58,8 +58,8 @@ td
 
 Task | Number of days | Must finish before
 -- | -- | --
-planing | 14 | -
-design + architecture | 7 | planing
+planning | 14 | -
+design + architecture | 7 | planning
 build data base | 3 | design + architecture
 log in and sign up | 7 | build data base
 change user settings | 5 | log in and sign up
