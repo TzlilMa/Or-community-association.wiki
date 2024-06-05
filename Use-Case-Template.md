@@ -512,3 +512,42 @@ The system displays a general error message.
 **Post Conditions:**
 - User views the details and status of their inquiries.
 - User can see responses or updates related to their inquiries.
+
+## 10.1 Use Case: Respond to Inquiry
+
+**Name:** User Respond to Inquiry
+
+**Brief Description:** This use case describes how a user responds to an inquiry on the community platform. The system allows the user to provide responses and updates to inquiries they have received.
+
+**Actors:**
+- User
+- System
+
+**Preconditions:**
+- The user must be logged in.
+- The user must have received inquiries that require a response.
+
+**Basic Flow:**
+1. User navigates to the "Inquiries Received" page.
+2. System retrieves the list of inquiries directed to the user.
+3. User selects an inquiry to respond to.
+4. System displays the details of the selected inquiry.
+5. User enters their response in the provided text box.
+6. User clicks the "Submit Response" button.
+7. System saves the response and updates the inquiry status.
+8. System sends a confirmation message to the user.
+
+**Alternate Flows:**
+- 3a. User views additional information or context before responding:
+  - System displays related information or context about the inquiry.
+  - User decides to respond to the inquiry.
+
+**Exception Flows:**
+- 7a. System encounters a technical issue while saving the response:
+  - System displays an error message.
+
+
+**Post Conditions:**
+- User's response is saved and associated with the inquiry.
+- Inquiry status is updated to reflect the new response.
+- The inquiring party is notified of the response.
