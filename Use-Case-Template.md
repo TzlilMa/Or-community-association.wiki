@@ -306,7 +306,7 @@ Inquiry is routed to the site managers.
 - Event is added to the user's personal calendar.
 - User receives confirmation of the addition.
 
-###6 Use Case: Navigate to Organization's Social Media
+**##6 Use Case: Navigate to Organization's Social Media**
 
 **Name:** User Navigate to Organization's Social Media
 
