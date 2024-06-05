@@ -8,7 +8,7 @@
 - User
 - DB
 
-**early conditions:**
+**Preconditions:**
 - The user must have a registered account.
 - The user is on the login page.
 
@@ -22,7 +22,7 @@
 **Alternate Flows:**
 1. The system will display a "I forgot my password" button. The user will be able to reset his password with the help of a link that will be sent to the email with which he registered with the system.
 
-**Abnormal flows:**
+**Exception Flows:**
 -The system displays an error message indicating invalid credentials.
 - The system displays a general error message.
 
@@ -50,7 +50,7 @@
 4. The system saves the user's data.
 5. The system navigates the user to the login page.
 
-**Abnormal flows:**
+**Exception Flows:**
 - The user registered with an existing email in the system: an error message will be displayed asking the user for a different email.
 
 **Advertising conditions:**
