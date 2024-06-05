@@ -240,6 +240,46 @@ System displays an error message.
 - The user remains logged in.
 ---
 
+### 3.2 Use Case: Share Personal Story
+
+**Name:** Share Personal Story
+
+**Brief Description:** This use case describes how a user shares a personal story on the community platform. The system allows the user to create, edit, and publish their story for other community members to view and interact with.
+
+**Actors:**
+- User
+- System
+
+**Preconditions:**
+- The user must be logged in.
+- The user must have the necessary permissions to post content.
+
+**Basic Flow:**
+1. User navigates to the "Share Your Story" page.
+2. User clicks the "Create New Story" button.
+3. User enters the title and content of the story.
+4. User optionally uploads images or media to accompany the story.
+5. User clicks the "Publish" button.
+6. System saves the story and makes it available to the community.
+7. System sends a confirmation message to the user.
+
+**Alternate Flows:**
+- 2a. User views guidelines or tips for sharing stories before creating a story:
+  - System displays guidelines or tips.
+  - User decides to create and share their story.
+- 4a. User saves the story as a draft:
+  - System saves the story as a draft.
+  - User can return to edit and publish the story later.
+
+**Exception Flows:**
+- 6a. System encounters a technical issue while saving or publishing the story:
+  - System displays an error message.
+ 
+
+**Post Conditions:**
+- User's story is published and available to the community.
+- Other community members can view the story.
+
 ### 4. Use Case: View and Submit Inquiry
 Name: User View and Submit Inquiry
 
