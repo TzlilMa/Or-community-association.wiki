@@ -339,3 +339,39 @@ Inquiry is routed to the site managers.
 
 **Post Conditions:**
 - User is redirected to the organization's social media page.
+
+**###7 ### Use Case: Chat**
+
+**Name:**Chat
+
+**Brief Description:** This use case describes how users initiate and engage in chat sessions with other users through the community platform. The system facilitates real-time communication between users.
+
+**Actors:**
+- User
+- System
+
+**Preconditions:**
+- The user must be logged in.
+- The user must have permission to chat with other users.
+
+**Basic Flow:**
+1. User navigates to the chat section of the community platform.
+2. User selects a contact or searches for a user to chat with.
+3. User clicks the "Start Chat" button.
+4. System opens a chat window and establishes a connection between the users.
+5. Users engage in a chat session.
+6. System logs the chat conversation for record-keeping.
+7. Chat session ends when users decide to end the conversation.
+
+**Alternate Flows:**
+- 2a. User views user's profile before starting the chat:
+  - System displays the selected user's profile information.
+  - User decides to initiate a chat session.
+
+**Exception Flows:**
+- 3a. Selected user is unavailable:
+  - System displays a message indicating that the user is unavailable.
+
+**Post Conditions:**
+- Users' conversation is logged for future reference.
+- Users have successfully communicated via the chat session.
