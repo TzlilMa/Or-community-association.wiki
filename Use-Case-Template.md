@@ -4,7 +4,7 @@
 
 **Brief Description:** This use case describes how a user connects to the community platform by providing their credentials. The system verifies the credentials and grants access to the user account.
 
-**Players:**
+**Actors:**
 - User
 - DB
 
@@ -36,11 +36,11 @@
 
 **Brief Description:** This use case describes how a user registers on the community platform. The user enters an email, password and personal details. At the end of the process, the details are saved in the system for connecting to the website.
 
-**Players:**
+**Actors:**
 - User
 - DB
 
-**early conditions:**
+**Preconditions:**
 - The user has an email address.
 
 **Basic Flow:**
@@ -53,7 +53,7 @@
 **Exception Flows:**
 - The user registered with an existing email in the system: an error message will be displayed asking the user for a different email.
 
-**Advertising conditions:**
+**Post conditions:**
 - The user can connect to the system with the email and password he provided.
 
 ---
