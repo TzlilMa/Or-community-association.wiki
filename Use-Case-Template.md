@@ -240,7 +240,7 @@ System displays an error message.
 - The user remains logged in.
 ---
 
-4. Use Case: View and Submit Inquiry
+###4. Use Case: View and Submit Inquiry
 Name: User View and Submit Inquiry
 
 Brief Description: This use case describes how a user views and submits inquiries to the community platform for support or information.
