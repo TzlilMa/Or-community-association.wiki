@@ -419,7 +419,7 @@ Inquiry is routed to the site managers.
 - Users' conversation is logged for future reference.
 - Users have successfully communicated via the chat session.
 
-### 8. Use Case: Link to Download Files
+### 7. Use Case: Link to Download Files
 
 **Name:** Link to Download Files
 
@@ -450,7 +450,7 @@ The system displays a general error message.
 
 - The user is redirected to the external website where they can download the file.
 
-## 9. Use Case: View Inquiry
+## 8. Use Case: View Inquiry
 
 **Name:** User View Inquiry
 
@@ -480,7 +480,7 @@ The system displays a general error message.
 - User views the details and status of their inquiries.
 - User can see responses or updates related to their inquiries.
 
-## 10.1 Use Case: Respond to Inquiry
+### 9.1. Use Case: Respond to Inquiry
 
 **Name:** User Respond to Inquiry
 
@@ -520,7 +520,7 @@ The system displays a general error message.
 - The inquiring party is notified of the response.
 
 ---
-### 11. Use Case: Manage Events
+### 10. Use Case: Manage Events
 **Name:** Manage Events
 
 **Brief Description:** This use case describes how a admin add, edit or delete event from calendar.
