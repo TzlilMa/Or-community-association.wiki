@@ -375,3 +375,34 @@ Inquiry is routed to the site managers.
 **Post Conditions:**
 - Users' conversation is logged for future reference.
 - Users have successfully communicated via the chat session.
+
+### 8. Use Case: Link to Download Files
+
+**Name:** Link to Download Files
+
+**Brief Description:** This use case describes how a user accesses and downloads files from the community platform. The system provides a link that redirects the user to a website where the file can be downloaded.
+
+**Actors:**
+- User
+- System
+
+**Preconditions:**
+
+- The user must be logged in.
+- The user is on the page with the file download link.
+
+**Basic Flow:**
+
+1. The user navigates to the page containing the file download links.
+2. The user selects the desired link
+3. The user clicks the "Download" link.
+4. The system redirects the user to the website where the file is hosted.
+
+**Exception Flows:**
+
+The system encounters a technical issue while redirecting to the external website:
+The system displays a general error message.
+
+**Post Conditions:**
+
+- The user is redirected to the external website where they can download the file.
