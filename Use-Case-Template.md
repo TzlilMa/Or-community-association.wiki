@@ -480,7 +480,7 @@ The system displays a general error message.
 - User views the details and status of their inquiries.
 - User can see responses or updates related to their inquiries.
 
-### 9.1. Use Case: Respond to Inquiry
+### 8.1. Use Case: Respond to Inquiry
 
 **Name:** User Respond to Inquiry
 
@@ -520,7 +520,7 @@ The system displays a general error message.
 - The inquiring party is notified of the response.
 
 ---
-### 10. Use Case: Manage Events
+### 9. Use Case: Manage Events
 **Name:** Manage Events
 
 **Brief Description:** This use case describes how a admin add, edit or delete event from calendar.
