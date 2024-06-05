@@ -1,50 +1,33 @@
-Based on the provided use case diagram, I'll write detailed use case templates for the following use cases:
+### 1. Use Case: Login
 
-### 1. Use Case: Log In
+**Name:** Login User
 
-**Name:** User Log In
+**Brief Description:** This use case describes how a user connects to the community platform by providing their credentials. The system verifies the credentials and grants access to the user account.
 
-**Brief Description:** This use case describes how a user logs into the community platform by providing their credentials. The system validates the credentials and grants access to the user's account.
-
-**Actors:**
+**Players:**
 - User
-- System
+- DB
 
-**Preconditions:**
+**early conditions:**
 - The user must have a registered account.
 - The user is on the login page.
 
 **Basic Flow:**
-1. User navigates to the login page.
-2. User enters their username and password.
-3. User clicks the "Log In" button.
-4. System validates the provided credentials.
-5. System grants access and redirects the user to their dashboard/homepage.
+1. The user navigates to the login page.
+2. The user enters their username and password.
+3. The user clicks the "Connect" button.
+4. The system verifies the credentials provided.
+5. The system grants access and directs the user to his home page.
 
 **Alternate Flows:**
-- 2a. User uses "Remember Me" feature:
-  - System pre-fills the username field based on stored information.
-- 4a. User uses a social media account to log in:
-  - System redirects the user to the social media authentication page.
-  - User authenticates via the social media platform.
-  - System validates the authentication token from the social media platform.
-  - System grants access and redirects the user to their dashboard/homepage.
+1. The system will display a "I forgot my password" button. The user will be able to reset his password with the help of a link that will be sent to the email with which he registered with the system.
 
-**Exception Flows:**
-- 4b. User provides incorrect username and/or password:
-  - System displays an error message indicating invalid credentials.
-  - System prompts the user to try again.
-- 4c. User account is locked due to multiple failed login attempts:
-  - System displays a message indicating the account is locked.
-  - System provides instructions for account recovery or unlocking.
-- 4d. System encounters a technical issue during validation:
-  - System displays a generic error message.
-  - System logs the issue for further investigation.
+**Abnormal flows:**
+-The system displays an error message indicating invalid credentials.
+- The system displays a general error message.
 
-**Post Conditions:**
-- User is logged in and redirected to their dashboard/homepage.
-- User session is initiated and maintained for the duration of their activity.
-- Failed login attempts are recorded for security monitoring.
+**Post conditions:**
+- The user is logged in and directed to his home page.
 
 ---
 
