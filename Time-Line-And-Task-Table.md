@@ -72,3 +72,7 @@ testing | 14 | all
 </body>
 
 </html>
+
+<img width="661" alt="timeline_update" src="https://github.com/TzlilMa/Or-community-association/assets/74896694/4f85f390-19c2-46fb-9a31-e2489ed5dc10">
+
+Critical path: inquiry system, testing.
