@@ -107,6 +107,7 @@
 - User's registration for the event is canceled.
 - Event's participant list is updated.
 
+---
 
 ### 3. Use Case: Update User Settings
 
