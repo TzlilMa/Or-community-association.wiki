@@ -6,7 +6,7 @@
 
 **Actors:**
 - User
-- DB
+- System
 
 **Preconditions:**
 - The user must have a registered account.
@@ -38,7 +38,7 @@
 
 **Actors:**
 - User
-- DB
+- System
 
 **Preconditions:**
 - The user has an email address.
