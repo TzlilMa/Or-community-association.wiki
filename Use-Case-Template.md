@@ -482,3 +482,33 @@ The system displays a general error message.
 **Post Conditions:**
 - User's personal calendar is displayed with all registered events.
 - User can see and interact with the event details on their calendar.
+
+## 10 Use Case: View Inquiry
+
+**Name:** User View Inquiry
+
+**Brief Description:** This use case describes how a user views their inquiries or responses to inquiries they have made on the community platform. The system displays the details and status of the inquiries.
+
+**Actors:**
+- User
+- System
+
+**Preconditions:**
+- The user must be logged in.
+
+
+**Basic Flow:**
+1. User navigates to the "My Inquiries" page.
+2. System retrieves the list of inquiries made by the user.
+3. System displays the list of inquiries with their status and details.
+4. User selects an inquiry to view detailed information.
+5. System displays the detailed view of the selected inquiry, including responses or updates.
+
+**Exception Flows:**
+- 3a. System encounters a technical issue while retrieving inquiries:
+  - System displays an error message.
+  - System logs the issue for further investigation.
+
+**Post Conditions:**
+- User views the details and status of their inquiries.
+- User can see responses or updates related to their inquiries.
