@@ -30,9 +30,9 @@
 - The user is logged in and directed to his home page.
 
 ---
-### 1. Use Case: Register
+### 2. Use Case: Sign Up
 
-**Name:** Sign up
+**Name:** Sign Up
 
 **Brief Description:** This use case describes how a user registers on the community platform. The user enters an email, password and personal details. At the end of the process, the details are saved in the system for connecting to the website.
 
@@ -57,7 +57,7 @@
 - The user can connect to the system with the email and password he provided.
 
 ---
-### 2. Use Case: Registration for the Event
+### 3. Use Case: Registration for the Event
 
 **Name:** User Register for Event
 
