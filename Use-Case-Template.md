@@ -170,11 +170,39 @@
 - User's personal calendar is updated with the added or removed event.
 - Event information is accurately reflected in the user's personal calendar.
 
-### 3 Use Case: Update User Settings
+### 3.1 Use Case: View User Settings
 
-**Name:** User Update Settings
+**Name:** View Personal Information
 
-**Brief Description:** This use case describes how a user updates their personal settings, such as contact information or preferences, on the community platform.
+**Brief Description:** This use case describes how a user views their personal information on the community platform. The system retrieves and displays the user's information.
+
+**Actors:**
+- User
+- System
+
+**Preconditions:**
+
+- The user must be logged in.
+- Basic Flow:
+
+**Basic Flow:**
+User navigates to the profile or personal information page.
+System retrieves the user's personal information from the database.
+System displays the personal information to the user.
+
+**Exception Flows:**
+2a. System encounters a technical issue while retrieving information:
+System displays an error message.
+
+**Post Conditions:**
+- User's personal information is displayed on the screen.
+- The user remains logged in.
+
+### 3.2 Use Case: Update Personal Information
+
+**Name:** Update Personal Information
+
+**Brief Description:** This use case describes how a user updates their personal information on the community platform. It extends the "View Personal Information" use case by allowing the user to make changes to their information.
 
 **Actors:**
 - User
@@ -182,32 +210,31 @@
 
 **Preconditions:**
 - The user must be logged in.
+- User is viewing their personal information that already saved in the system.
+Basic Flow:
 
-**Basic Flow:**
-1. User navigates to the settings page.
-2. User updates their personal information or preferences.
-3. User clicks the "Save" button.
-4. System validates the changes.
-5. System updates the user's settings in the database.
-6. System confirms the changes to the user.
+User clicks the "Edit" button on the personal information page.
+System enables the editable fields for personal information.
+User updates the desired information.
+User clicks the "Save" button.
+System validates the updated information.
+System updates the user's information in the database.
+System confirms the changes to the user.
+Alternate Flows:
 
-**Alternate Flows:**
-- 2a. User decides to discard changes:
-  - User clicks the "Cancel" button.
-  - System discards any changes and returns to the previous page.
+3a. User decides to discard changes:
+User clicks the "Cancel" button.
+System discards any changes and returns to the view mode.
+Exception Flows:
 
-**Exception Flows:**
-- 4a. System encounters a validation error (e.g., invalid email format):
-  - System displays an error message.
-  - System prompts the user to correct the information.
-- 5a. System encounters a technical issue while saving changes:
-  - System displays an error message.
-  - System logs the issue for further investigation.
+5a. System encounters a validation error (e.g., invalid age):
+System displays an error message.
 
-**Post Conditions:**
-- User settings are updated in the database.
-- User receives confirmation of the changes.
+Post Conditions:
 
+User's personal information is updated in the database.
+User receives confirmation of the changes.
+The user remains logged in.
 ---
 
 ### 4. Use Case: View and Submit Inquiry
