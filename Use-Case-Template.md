@@ -66,7 +66,7 @@ Based on the provided use case diagram, I'll write detailed use case templates f
 1. User navigates to the events page.
 2. User selects an event to register for.
 3. User clicks the "Register" button.
-4. System confirms the registration and updates the participant list.
+4. System updates the participant list.
 5. System sends a confirmation message to the user.
 
 **Alternate Flows:**
@@ -86,9 +86,9 @@ Based on the provided use case diagram, I'll write detailed use case templates f
 **Post Conditions:**
 - User is registered for the event.
 - Event's participant list is updated.
-- User receives a confirmation message.
 
 ---
+
 
 ### 3. Use Case: Update User Settings
 
