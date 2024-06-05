@@ -45,7 +45,7 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
+.xl65
 	{text-align:center;
 	vertical-align:top;}
 -->
@@ -60,7 +60,7 @@ planing | 14 | -
 design + architecture | 7 | planing
 build data base | 3 | design + architecture
 log in and sign up | 3 | build data base
-change user settings | 4 | log in and sign up
+change user settings | 2 | log in and sign up
 fronted | 7 | design + architecture
 user calander | 5 | build data base
 group chat | 7 | build data base
