@@ -52,7 +52,7 @@ Based on the provided use case diagram, I'll write detailed use case templates f
 
 **Name:** User Register for Event
 
-**Brief Description:** This use case describes how a user registers for an event through the community platform. The system confirms the registration and updates the event's participant list.
+**Brief Description:** This use case describes how a user registers for an event through the community platform. The system updates the event's participant list.
 
 **Actors:**
 - User
