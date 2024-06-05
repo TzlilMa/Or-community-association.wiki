@@ -2,6 +2,7 @@
 
 ***
 
+
 **User Registration and Verification**
 Users must be able to register on the personal site and verify their account using a username and password to log in.
 
@@ -32,3 +33,25 @@ Provide links to social media platforms such as Facebook, Instagram, and the mai
 
 **Main Website**
 The organization's main website will include a button linking to the personal site.
+
+---
+
+### Non-Functional Requirements
+---
+**Data Security**
+User data must be stored securely, according to the level of security provided by firebase.
+
+**Scalability**
+The platform must handle a growing user base and increased traffic without a significant decrease in performance, supporting up to 500 users simultaneously.
+
+**User experience**
+The user interface will include a detailed menu that allows navigation on the site with the ability to obtain requested content while using the system minimally.
+
+**Maintenance**
+The system must be easy to maintain and update, with clear documentation for administrators and developers.
+
+**Visibility**
+The design of the site will be in the colors of the association's logo and the image site.
+
+**Group chat**
+24/7 open chat feature must be available for all registered community members. Chat history will be kept for three months back.
