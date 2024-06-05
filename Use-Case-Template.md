@@ -30,7 +30,33 @@
 - The user is logged in and directed to his home page.
 
 ---
+### 1. Use Case: Register
 
+**Name:** Sign up
+
+**Brief Description:** This use case describes how a user registers on the community platform. The user enters an email, password and personal details. At the end of the process, the details are saved in the system for connecting to the website.
+
+**Players:**
+- User
+- DB
+
+**early conditions:**
+- The user has an email address.
+
+**Basic Flow:**
+1. The user navigates to the registration page.
+2. The user enters the email, password and personal details.
+3. The user clicks the "Register" button.
+4. The system saves the user's data.
+5. The system navigates the user to the login page.
+
+**Abnormal flows:**
+- The user registered with an existing email in the system: an error message will be displayed asking the user for a different email.
+
+**Advertising conditions:**
+- The user can connect to the system with the email and password he provided.
+
+---
 ### 2. Use Case: Registration for the Event
 
 **Name:** User Register for Event
