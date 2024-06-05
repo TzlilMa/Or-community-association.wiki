@@ -306,4 +306,33 @@ Inquiry is routed to the site managers.
 - Event is added to the user's personal calendar.
 - User receives confirmation of the addition.
 
-These templates cover the key interactions and outcomes for each use case, ensuring comprehensive documentation of system functionalities.
+###6 Use Case: Navigate to Organization's Social Media
+
+**Name:** User Navigate to Organization's Social Media
+
+**Brief Description:** This use case describes how a user navigates to the community organization's social media pages through the community platform. The system provides links to the organization's social media profiles.
+
+**Actors:**
+- User
+- System
+
+**Preconditions:**
+- The user must be logged in.
+
+**Basic Flow:**
+1. User navigates to the community platform's homepage or social media section.
+2. User selects a social media icon or link corresponding to the organization's social media page.
+3. System redirects the user to the selected social media page in a new browser tab or window.
+
+**Alternate Flows:**
+- 2a. User views additional information about the social media presence:
+  - System displays brief information about the organization's social media activities.
+  - User decides to navigate to the social media page.
+
+**Exception Flows:**
+- 3a. User encounters a broken link or technical issue:
+  - System displays an error message.
+
+
+**Post Conditions:**
+- User is redirected to the organization's social media page.
