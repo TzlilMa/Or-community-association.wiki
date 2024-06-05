@@ -485,7 +485,7 @@ The system displays a general error message.
 
 - The user is redirected to the external website where they can download the file.
 
-## 9 Use Case: View Inquiry
+## 9. Use Case: View Inquiry
 
 **Name:** User View Inquiry
 
