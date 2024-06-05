@@ -407,7 +407,7 @@ The system displays a general error message.
 
 - The user is redirected to the external website where they can download the file.
 
-**## 9 Use Case: View Personal Calendar**
+### 9 Use Case: View Personal Calendar
 
 **Name:** User View Personal Calendar
 
