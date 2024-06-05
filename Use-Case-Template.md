@@ -208,7 +208,7 @@
 - User's personal calendar is updated with the added or removed event.
 - Event information is accurately reflected in the user's personal calendar.
 
-### 3. Use Case: View User Settings
+### 3. Use Case: View Personal Information
 
 **Name:** View Personal Information
 
@@ -236,9 +236,9 @@ System displays an error message.
 - User's personal information is displayed on the screen.
 - The user remains logged in.
 
-### 3.1 Use Case: Update Personal Information
+### 3.1 Use Case: Update User Settings
 
-**Name:** Update Personal Information
+**Name:** Update User Settings
 
 **Brief Description:** This use case describes how a user updates their personal information on the community platform. It extends the "View Personal Information" use case by allowing the user to make changes to their information.
 
@@ -318,7 +318,7 @@ System displays an error message.
 - User's story is published and available to the community.
 - Other community members can view the story.
 
-### 4. Use Case: View and Submit Inquiry
+### 4. Use Case: View and Submit Inquiry by Subject
 Name: User View and Submit Inquiry
 
 Brief Description: This use case describes how a user views and submits inquiries to the community platform for support or information.
@@ -352,42 +352,7 @@ Inquiry is routed to the site managers.
 
 ---
 
-### 5. Use Case: Add Event to Calendar
-
-**Name:** User Add Event to Calendar
-
-**Brief Description:** This use case describes how a user adds an event to their personal calendar on the community platform. The system updates the user's calendar and provides reminders if configured.
-
-**Actors:**
-- User
-- System
-
-**Preconditions:**
-- The user must be logged in.
-- The event must be available.
-
-**Basic Flow:**
-1. User navigates to the events page.
-2. User selects an event to add to their calendar.
-3. User clicks the "Add to Calendar" button.
-4. System updates the user's personal calendar with the event.
-5. System confirms the addition to the user.
-
-**Alternate Flows:**
-- 2a. User views event details before adding it to the calendar:
-  - System displays detailed information about the event.
-  - User decides to add the event to their calendar.
-
-**Exception Flows:**
-- 4a. System encounters a technical issue while updating the calendar:
-  - System displays an error message.
-  - System logs the issue for further investigation.
-
-**Post Conditions:**
-- Event is added to the user's personal calendar.
-- User receives confirmation of the addition.
-
-### 6. Use Case: Navigate to Organization's Social Media
+### 5. Use Case: Navigate to Organization's Social Media
 
 **Name:** User Navigate to Organization's Social Media
 
@@ -418,7 +383,7 @@ Inquiry is routed to the site managers.
 **Post Conditions:**
 - User is redirected to the organization's social media page.
 
-### 7. Use Case: Chat
+### 6. Use Case: Chat
 
 **Name:**Chat
 
