@@ -1,1 +1,1 @@
-![architecture](https://github.com/TzlilMa/Or-community-association/assets/74896694/b6d8f45b-cf48-4057-89d7-e92dd79d96e6)
+<img width="661" alt="architecture1" src="https://github.com/TzlilMa/Or-community-association/assets/74896694/5ad13e5b-9ea3-4de5-a5ba-ac34edef9033">
