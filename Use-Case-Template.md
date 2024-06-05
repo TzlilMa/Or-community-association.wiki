@@ -57,7 +57,45 @@
 - The user can connect to the system with the email and password he provided.
 
 ---
-### 2. Use Case: Registration for the Event
+
+
+### 2 Use Case: View Personal Calendar
+
+**Name:** User View Personal Calendar
+
+**Brief Description:** This use case describes how a user views their personal calendar to see the events they have registered for on the community platform. The system displays the user's calendar with all scheduled events.
+
+**Actors:**
+- User
+- System
+
+**Preconditions:**
+- The user must be logged in.
+- The user must have registered for events that are displayed on the calendar.
+
+**Basic Flow:**
+1. User navigates to the personal calendar page.
+2. System retrieves the user's registered events.
+3. System displays the personal calendar with the events highlighted.
+4. User views the details of the events on their calendar.
+
+**Alternate Flows:**
+- 2a. User filters events by date or type:
+  - System applies the filter criteria.
+  - System updates the calendar view according to the applied filters.
+- 2b. User views event details:
+  - User clicks on an event.
+  - System displays detailed information about the selected event.
+
+**Exception Flows:**
+- 3a. System encounters a technical issue while retrieving events:
+  - System displays an error message.
+
+**Post Conditions:**
+- User's personal calendar is displayed with all registered events.
+- User can see and interact with the event details on their calendar.
+
+### 2.1 Use Case: Registration for the Event
 
 **Name:** User Register for Event
 
@@ -98,7 +136,7 @@
 
 ---
 
-### 2.1 Use Case: Cancellation of Event Registration
+### 2.2 Use Case: Cancellation of Event Registration
 
 **Name:** User Cancel Event Registration
 
@@ -135,7 +173,7 @@
 
 ---
 
-### 2.2 Use Case: Update Personal Calendar
+### 2.3 Use Case: Update Personal Calendar
 
 **Name:** User Update Personal Calendar
 
@@ -447,43 +485,7 @@ The system displays a general error message.
 
 - The user is redirected to the external website where they can download the file.
 
-### 9 Use Case: View Personal Calendar
-
-**Name:** User View Personal Calendar
-
-**Brief Description:** This use case describes how a user views their personal calendar to see the events they have registered for on the community platform. The system displays the user's calendar with all scheduled events.
-
-**Actors:**
-- User
-- System
-
-**Preconditions:**
-- The user must be logged in.
-- The user must have registered for events that are displayed on the calendar.
-
-**Basic Flow:**
-1. User navigates to the personal calendar page.
-2. System retrieves the user's registered events.
-3. System displays the personal calendar with the events highlighted.
-4. User views the details of the events on their calendar.
-
-**Alternate Flows:**
-- 2a. User filters events by date or type:
-  - System applies the filter criteria.
-  - System updates the calendar view according to the applied filters.
-- 2b. User views event details:
-  - User clicks on an event.
-  - System displays detailed information about the selected event.
-
-**Exception Flows:**
-- 3a. System encounters a technical issue while retrieving events:
-  - System displays an error message.
-
-**Post Conditions:**
-- User's personal calendar is displayed with all registered events.
-- User can see and interact with the event details on their calendar.
-
-## 10 Use Case: View Inquiry
+## 9 Use Case: View Inquiry
 
 **Name:** User View Inquiry
 
