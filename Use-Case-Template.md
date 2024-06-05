@@ -30,7 +30,7 @@
 - The user is logged in and directed to his home page.
 
 ---
-### 2. Use Case: Sign Up
+### 1.2 Use Case: Sign Up
 
 **Name:** Sign Up
 
@@ -57,7 +57,7 @@
 - The user can connect to the system with the email and password he provided.
 
 ---
-### 3. Use Case: Registration for the Event
+### 2. Use Case: Registration for the Event
 
 **Name:** User Register for Event
 
