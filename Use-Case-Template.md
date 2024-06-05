@@ -340,7 +340,7 @@ Inquiry is routed to the site managers.
 **Post Conditions:**
 - User is redirected to the organization's social media page.
 
-**###7 ### Use Case: Chat**
+### 7 Use Case: Chat
 
 **Name:**Chat
 
