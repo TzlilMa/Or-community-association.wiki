@@ -54,7 +54,7 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-Ta+B1+A1:C11 | Number of days | Must finish before
+Task | Number of days | Must finish before
 -- | -- | --
 planing | 14 | -
 design + architecture | 7 | planing
