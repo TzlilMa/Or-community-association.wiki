@@ -54,7 +54,7 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-Task | Number of days | Must finish before
+Ta+B1+A1:C11 | Number of days | Must finish before
 -- | -- | --
 planing | 14 | -
 design + architecture | 7 | planing
@@ -64,7 +64,7 @@ change user settings | 2 | log in and sign up
 fronted | 7 | design + architecture
 user calander | 5 | build data base
 group chat | 7 | build data base
-inquiry system | 7 | build data base
+inquiry system | 11 | build data base
 testing | 14 | all
 
 
