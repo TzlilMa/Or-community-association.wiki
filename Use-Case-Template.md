@@ -526,18 +526,17 @@ The system displays a general error message.
 **Brief Description:** This use case describes how a admin add, edit or delete event from calendar.
 
 **Actors:**
-Admin
-DB
+- User
+- System
 
 **Preconditions:**
 The Admin must be logged in to the system.
 
 **Basic Flow:**
-Admin navigates to the calendar page.
-Admin selects the relevent date.
-Admin recieve details about the events in this date.
-Admin choose which action to use - Add, edit or delete event.
-System records the event.
+1. Admin navigates to the calendar page.
+2. Admin selects the relevent date.
+3. Admin recieve details about the events in this date.
+4. Admin choose which action to use - Add, edit or delete event.
 
 **Alternate Flows:**
 - Admin decide to not take an action.
@@ -550,3 +549,39 @@ System records the event.
 -The event data will be saved in the system and displayed to the other users of the website on the calendar page.
 
 ---
+
+### 10. Use Case: Add Information on Each Subject
+
+**Name:** Add Information on Each Subject
+
+**Brief Description:** This use case describes how an admin adds information on each subject within the community platform. The system verifies the admin's credentials and updates the subject information in the database.
+
+**Actors:**
+- Admin
+- System
+
+**Preconditions:**
+
+- The admin must be logged in.
+- The admin has access to the subject management page.
+
+**Basic Flow:**
+
+1. The admin navigates to the subject management page.
+2. The admin selects the subject to update.
+3. The admin enters the new information for the subject.
+4. The admin clicks the "Save" button.
+5. The system verifies the input data.
+6. The system updates the subject information in the database.
+7. The system confirms the update and displays the updated information.
+
+**Alternate Flows:**
+
+**Exception Flows:**
+
+The system encounters a technical issue while saving changes:
+The system displays a general error message.
+
+**Post Conditions:**
+
+- The subject information is updated in the database.
