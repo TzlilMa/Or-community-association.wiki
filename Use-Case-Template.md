@@ -546,6 +546,7 @@ System records the event.
 - The system fails to update the event data - an error message will be displayed.
 
 **Post Conditions:**
+
 -The event data will be saved in the system and displayed to the other users of the website on the calendar page.
 
 ---
