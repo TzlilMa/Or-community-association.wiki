@@ -30,7 +30,7 @@
 - The user is logged in and directed to his home page.
 
 ---
-### 1.2 Use Case: Sign Up
+### 1.1 Use Case: Sign Up
 
 **Name:** Sign Up
 
@@ -57,7 +57,7 @@
 - The user can connect to the system with the email and password he provided.
 
 ---
-### 2. Use Case: Registration for the Event
+### 2 Use Case: Registration for the Event
 
 **Name:** User Register for Event
 
@@ -98,7 +98,7 @@
 
 ---
 
-###2.1 Use Case: Cancellation of Event Registration
+### 2.1 Use Case: Cancellation of Event Registration
 
 **Name:** User Cancel Event Registration
 
@@ -135,7 +135,7 @@
 
 ---
 
-#2.2 Use Case: Update Personal Calendar
+### 2.2 Use Case: Update Personal Calendar
 
 **Name:** User Update Personal Calendar
 
@@ -309,7 +309,7 @@ Inquiry is routed to the site managers.
 - Event is added to the user's personal calendar.
 - User receives confirmation of the addition.
 
-**##6 Use Case: Navigate to Organization's Social Media**
+### 6 Use Case: Navigate to Organization's Social Media
 
 **Name:** User Navigate to Organization's Social Media
 
