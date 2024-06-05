@@ -72,6 +72,41 @@
 
 ---
 
+###2.1 Use Case: Cancellation of Event Registration
+
+**Name:** User Cancel Event Registration
+
+**Brief Description:** This use case describes how a user cancels their registration for an event through the community platform. The system updates the event's participant list accordingly.
+
+**Actors:**
+- User
+- System
+
+**Preconditions:**
+- The user must be logged in.
+- The user must be registered for the event.
+
+**Basic Flow:**
+1. User navigates to their registered events page.
+2. User selects an event to cancel registration.
+3. User clicks the "Cancel Registration" button.
+4. System updates the participant list.
+5. System sends a confirmation message to the user.
+
+**Alternate Flows:**
+- 2a. User views event details before canceling registration:
+  - System displays detailed information about the event.
+  - User decides to cancel their registration.
+
+**Exception Flows:**
+- 4a. User encounters a technical issue during cancellation:
+  - System displays an error message.
+  - System logs the issue for further investigation.
+
+**Post Conditions:**
+- User's registration for the event is canceled.
+- Event's participant list is updated.
+
 
 ### 3. Use Case: Update User Settings
 
