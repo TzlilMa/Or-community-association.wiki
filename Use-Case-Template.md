@@ -57,7 +57,7 @@
 - The user can connect to the system with the email and password he provided.
 
 ---
-### 2 Use Case: Registration for the Event
+### 2. Use Case: Registration for the Event
 
 **Name:** User Register for Event
 
@@ -170,7 +170,7 @@
 - User's personal calendar is updated with the added or removed event.
 - Event information is accurately reflected in the user's personal calendar.
 
-### 3 Use Case: View User Settings
+### 3. Use Case: View User Settings
 
 **Name:** View Personal Information
 
@@ -309,7 +309,7 @@ Inquiry is routed to the site managers.
 - Event is added to the user's personal calendar.
 - User receives confirmation of the addition.
 
-### 6 Use Case: Navigate to Organization's Social Media
+### 6. Use Case: Navigate to Organization's Social Media
 
 **Name:** User Navigate to Organization's Social Media
 
