@@ -553,3 +553,34 @@ The system displays a general error message.
 - User's response is saved and associated with the inquiry.
 - Inquiry status is updated to reflect the new response.
 - The inquiring party is notified of the response.
+
+---
+### 11. Use Case: Manage Events
+**Name:** Manage Events
+
+**Brief Description:** This use case describes how a admin add, edit or delete event from calendar.
+
+**Actors:**
+Admin
+DB
+
+**Preconditions:**
+The Admin must be logged in to the system.
+
+**Basic Flow:**
+Admin navigates to the calendar page.
+Admin selects the relevent date.
+Admin recieve details about the events in this date.
+Admin choose which action to use - Add, edit or delete event.
+System records the event.
+
+**Alternate Flows:**
+- Admin decide to not take an action.
+
+**Exception Flows:**
+- The system fails to update the event data - an error message will be displayed.
+
+**Post Conditions:**
+-The event data will be saved in the system and displayed to the other users of the website on the calendar page.
+
+---
