@@ -11,7 +11,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/tzlil/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/tzlil/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
+<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -46,11 +46,11 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl65
+.xl63
 	{text-align:center;
 	vertical-align:top;}
 -->
-
+</style>
 </head>
 
 <body link="#0563C1" vlink="#954F72">
@@ -58,27 +58,19 @@ td
 
 Task | Number of days | Must finish before
 -- | -- | --
-planning | 14 | -
-design + architecture | 7 | planning
+planing | 14 | -
+design + architecture | 7 | planing
 build data base | 3 | design + architecture
-log in and sign up | 7 | build data base
-change user settings | 5 | log in and sign up
+log in and sign up | 3 | build data base
+change user settings | 4 | log in and sign up
 fronted | 7 | design + architecture
 user calander | 5 | build data base
 group chat | 7 | build data base
+inquiry system | 7 | build data base
 testing | 14 | all
-  |   |  
 
 
 
 </body>
 
 </html>
-
-
-
-<img width="512" alt="timeline3" src="https://github.com/TzlilMa/Or-community-association/assets/74896694/502ce0ab-36cd-40be-921c-65adf5c76ac1">
-
-
-
-Critical path: log in and sign up, change user settings, testing. 
