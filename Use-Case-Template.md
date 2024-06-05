@@ -237,43 +237,37 @@ User receives confirmation of the changes.
 The user remains logged in.
 ---
 
-### 4. Use Case: View and Submit Inquiry
+4. Use Case: View and Submit Inquiry
+Name: User View and Submit Inquiry
 
-**Name:** User View and Submit Inquiry
+Brief Description: This use case describes how a user views and submits inquiries to the community platform for support or information.
 
-**Brief Description:** This use case describes how a user views and submits inquiries to the community platform for support or information.
+Actors:
+User
+DB
 
-**Actors:**
-- User
-- System
+Preconditions:
+The user must be logged in.
 
-**Preconditions:**
-- The user must be logged in.
+Basic Flow:
+User navigates to the inquiries page.
+User selects the option to submit a new inquiry.
+User fills in the inquiry form with the required details.
+User submits the inquiry.
+System records the inquiry and sends a confirmation to the user.
+System routes the inquiry to the site manager.
 
-**Basic Flow:**
-1. User navigates to the inquiries page.
-2. User selects the option to submit a new inquiry.
-3. User fills in the inquiry form with the required details.
-4. User submits the inquiry.
-5. System records the inquiry and sends a confirmation to the user.
-6. System routes the inquiry to the appropriate department for response.
+Alternate Flows:
+System displays a list of past inquiries and their statuses.
 
-**Alternate Flows:**
-- 2a. User views past inquiries before submitting a new one:
-  - System displays a list of past inquiries and their statuses.
-  - User decides to submit a new inquiry.
+Exception Flows:
+-System prompts the user to fill in the missing details.
+-System encounters a technical issue while recording the inquiry threfore displays an error message.
 
-**Exception Flows:**
-- 4a. User submits incomplete inquiry form:
-  - System prompts the user to fill in the missing details.
-- 5a. System encounters a technical issue while recording the inquiry:
-  - System displays an error message.
-  - System logs the issue for further investigation.
-
-**Post Conditions:**
-- Inquiry is recorded in the system.
-- User receives confirmation of the submission.
-- Inquiry is routed to the appropriate department for response.
+Post Conditions:
+Inquiry is recorded in the system.
+User receives confirmation of the submission.
+Inquiry is routed to the site managers.
 
 ---
 
