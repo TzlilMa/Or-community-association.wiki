@@ -170,7 +170,7 @@
 - User's personal calendar is updated with the added or removed event.
 - Event information is accurately reflected in the user's personal calendar.
 
-### 3.1 Use Case: View User Settings
+### 3 Use Case: View User Settings
 
 **Name:** View Personal Information
 
@@ -198,7 +198,7 @@ System displays an error message.
 - User's personal information is displayed on the screen.
 - The user remains logged in.
 
-### 3.2 Use Case: Update Personal Information
+### 3.1 Use Case: Update Personal Information
 
 **Name:** Update Personal Information
 
@@ -211,30 +211,33 @@ System displays an error message.
 **Preconditions:**
 - The user must be logged in.
 - User is viewing their personal information that already saved in the system.
-Basic Flow:
 
-User clicks the "Edit" button on the personal information page.
-System enables the editable fields for personal information.
-User updates the desired information.
-User clicks the "Save" button.
-System validates the updated information.
-System updates the user's information in the database.
-System confirms the changes to the user.
-Alternate Flows:
+**Basic Flow:**
+
+1.User clicks the "Edit" button on the personal information page.
+2.System enables the editable fields for personal information.
+3.User updates the desired information.
+4.User clicks the "Save" button.
+5.System validates the updated information.
+6.System updates the user's information in the database.
+7.System confirms the changes to the user.
+
+**Alternate Flows:**
 
 3a. User decides to discard changes:
 User clicks the "Cancel" button.
 System discards any changes and returns to the view mode.
-Exception Flows:
+
+**Exception Flows:**
 
 5a. System encounters a validation error (e.g., invalid age):
 System displays an error message.
 
-Post Conditions:
+**Post Conditions:**
 
-User's personal information is updated in the database.
-User receives confirmation of the changes.
-The user remains logged in.
+- User's personal information is updated in the database.
+- User receives confirmation of the changes.
+- The user remains logged in.
 ---
 
 4. Use Case: View and Submit Inquiry
