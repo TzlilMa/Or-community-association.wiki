@@ -59,7 +59,7 @@
 ---
 
 
-### 2 Use Case: View Personal Calendar
+### 2. Use Case: View Personal Calendar
 
 **Name:** User View Personal Calendar
 
