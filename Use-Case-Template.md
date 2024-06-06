@@ -173,41 +173,6 @@
 
 ---
 
-### 2.3 Use Case: Update Personal Calendar
-
-**Name:** User Update Personal Calendar
-
-**Brief Description:** This use case describes how a user updates their personal calendar by adding or removing events they have registered for or canceled through the community platform.
-
-**Actors:**
-- User
-- System
-
-**Preconditions:**
-- The user must be logged in.
-- The user must have events they can add to or remove from their personal calendar.
-
-**Basic Flow:**
-1. User navigates to their personal calendar page.
-2. User selects an event to add or remove.
-3. User clicks the "Add to Calendar" or "Remove from Calendar" button.
-4. System updates the user's personal calendar.
-5. System sends a confirmation message to the user.
-
-**Alternate Flows:**
-- 2a. User views event details before adding or removing:
-  - System displays detailed information about the event.
-  - User decides to add or remove the event from their calendar.
-
-**Exception Flows:**
-- 4a. User encounters a technical issue during the update:
-  - System displays an error message.
-  - System logs the issue for further investigation.
-
-**Post Conditions:**
-- User's personal calendar is updated with the added or removed event.
-- Event information is accurately reflected in the user's personal calendar.
-
 ### 3. Use Case: View Personal Information
 
 **Name:** View Personal Information
