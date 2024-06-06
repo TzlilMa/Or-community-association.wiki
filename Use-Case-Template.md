@@ -136,7 +136,7 @@
 
 ---
 
-### 2.2 Use Case: Cancellation of Event Registration
+### 2.2 Use Case: Cancel Registration
 
 **Name:** User Cancel Event Registration
 
