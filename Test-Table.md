@@ -269,4 +269,129 @@ td
       <td></td>
       <td>Personal calendar with events is displayed</td>
       <td></td>
+    <tr>
+      <td>9</td>
+      <td>Register for an event</td>
+      <td>User must be logged in and event must be available for registration</td>
+      <td>
+        1. Log in<br>
+        2. Navigate to events page<br>
+        3. Select event<br>
+        4. Click 'Register'
+      </td>
+      <td></td>
+      <td>User is registered for the event</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>Register for an event</td>
+      <td>User must be logged in and event must be available for registration</td>
+      <td>
+        1. Log in<br>
+        2. Navigate to events page<br>
+        3. Select event<br>
+        4. Click 'Register'
+      </td>
+      <td></td>
+      <td>User is registered for the event and a message will be sent of success, after the registration the event will be on the user's personal calendar</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>Cancel event registration</td>
+      <td>User must be logged in and registered for the event</td>
+      <td>
+        1. Log in<br>
+        2. Navigate to personal calendar<br>
+        3. Select event<br>
+        4. Click 'Cancel Registration'
+      </td>
+      <td></td>
+      <td>User's registration for the event is canceled, a message will be sent to the user and the event won't be on their personal calendar</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>View personal information</td>
+      <td>User must be logged in</td>
+      <td>
+        1. Log in<br>
+        2. Navigate to personal information page
+      </td>
+      <td></td>
+      <td>User's personal information is displayed</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>Update personal information</td>
+      <td>User must be logged in and viewing personal information</td>
+      <td>
+        1. Log in<br>
+        2. Navigate to personal information page<br>
+        3. Click 'Edit'<br>
+        4. Update information<br>
+        5. Click 'Save'
+      </td>
+      <td>Updated information</td>
+      <td>User's personal information is updated and added to database</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>Share personal story</td>
+      <td>User must be logged in and chose to share the personal story</td>
+      <td>
+        1. Log in<br>
+        2. Navigate to 'Personal Information' page<br>
+        3. Enter story details<br>
+        4. Click 'Publish'
+      </td>
+      <td>Story details</td>
+      <td>Story is published and available to the community in the story page</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>Submit new inquiry</td>
+      <td>User must be logged in</td>
+      <td>
+        1. Log in<br>
+        2. Navigate to inquiries page<br>
+        3. Click 'Submit New Inquiry' and select inquiry subject<br>
+        4. Fill in form<br>
+        5. Click 'Submit'
+      </td>
+      <td>Inquiry details and inquiry subject</td>
+      <td>Inquiry is recorded and confirmation is sent</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>View past inquiries</td>
+      <td>User must be logged in</td>
+      <td>
+        1. Log in<br>
+        2. Navigate to inquiries page<br>
+        3. View past inquiries
+      </td>
+      <td></td>
+      <td>List of past inquiries and statuses is displayed. Only inquiries of the last 3 months</td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
+
      
