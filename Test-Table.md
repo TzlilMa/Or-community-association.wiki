@@ -268,6 +268,8 @@ td
       </td>
       <td></td>
       <td>Personal calendar with events is displayed</td>
+      <td></td>
+      <td></td>
     <tr>
       <td>9</td>
       <td>Register for an event</td>
