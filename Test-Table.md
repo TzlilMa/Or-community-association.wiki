@@ -11,7 +11,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:////Users/barcohen/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip.htm">
 <link rel=File-List
 href="file:////Users/barcohen/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
