@@ -62,16 +62,26 @@ td
 
 Test ID | Test Description | Precondition | Test Steps | Test Data   (Inputs) | Expected Results | Actual Results | Pass/Fail
 -- | -- | -- | -- | -- | -- | -- | --
-TC01 | View list of inquiries | User must be logged in & Admin User Only | 1. Log in     2. Navigate to 'My Inquiries' page 3.view only Inquiries that don’t have   response yet | N/A | List of user's inquiries is   displayed
+TC01 | View list of inquiries | User must be logged in & Admin Role | 1. Log in     2. Navigate to 'My Inquiries' page 3.view onlut inquiries that don’t and   respones | User must sent inquriy | List of user's inquiries is   displayed
 TC02 | View inquiry details | User must be logged in | 1. Log in     2. Navigate to 'My Inquiries' page     3. Select an inquiry | N/A | Details of the selected inquiry are   displayed
-TC03 | View inquiry with responses | User must be logged in | 1. Log in     2. Navigate to 'My Inquiries' page     3. Select an inquiry with responses | N/A | Inquiry details and responses are   displayed
-TC04 | Handle no inquiries | User must be logged in | 1. Log in     2. Navigate to 'My Inquiries' page | N/A | Message indicating no inquiries is   displayed
-TC05 | Handle technical issue retrieving inquiries | User must be logged in | 1. Simulate technical issue     2. Log in     3. Navigate to 'My Inquiries' page | N/A | Error message is displayed
-TC06 | Validate inquiry status | User must be logged in | 1. Log in     2. Navigate to 'My Inquiries' page     3. Verify status of inquiries | N/A | Correct status for each inquiry is   displayed
-TC07 | Check inquiry filtering | User must be logged in | 1. Log in     2. Navigate to 'My Inquiries' page     3. Apply filter | N/A | List of inquiries is updated based   on filter criteria
-TC08 | Test navigation from inquiry list to details | User must be logged in | 1. Log in     2. Navigate to 'My Inquiries' page     3. Select an inquiry to view details | N/A | Navigation to inquiry details page   is successful
-TC09 | Validate inquiry sorting | User must be logged in | 1. Log in     2. Navigate to 'My Inquiries' page     3. Apply sorting | N/A | List of inquiries is sorted based on   criteria
-TC10 | Check inquiry pagination | User must be logged in | 1. Log in     2. Navigate to 'My Inquiries' page     3. Navigate through pages of inquiries | N/A | Pagination works correctly, allowing   user to navigate inquiries
+TC03 | Respond to an inquiry | User must be logged in | 1. Log in     2. Navigate to 'Inquiries Received' page     3. Select an inquiry     4. Enter response     5. Click 'Submit Response' | Response text | Response is saved and inquiry status   is updated
+TC04 | Handle no received inquiries | User must be logged in | 1. Log in     2. Navigate to 'Inquiries Received' page | N/A | Message indicating no inquiries is   displayed
+TC05 | Add a new event | Admin must be logged in | 1. Log in as Admin     2. Navigate to calendar page     3. Select date     4. Add event details     5. Click 'Add Event' | Event details (title, date, time) | Event is added and displayed on   calendar
+TC06 | Edit an existing event | Admin must be logged in | 1. Log in as Admin     2. Navigate to calendar page     3. Select date     4. Select event to edit     5. Edit event details     6. Click 'Save' | Event details (title, date, time) | Event is updated and changes are   reflected on calendar
+TC07 | Add new information to subject | Admin must be logged in | 1. Log in as Admin     2. Navigate to subject management page     3. Select subject     4. Enter information     5. Click 'Save' | Subject information (text) | Information is saved and displayed   on subject page
+TC08 | Edit existing subject information | Admin must be logged in | 1. Log in as Admin     2. Navigate to subject management page     3. Select subject     4. Edit information     5. Click 'Save' | Subject information (text) | Information is updated and displayed   on subject page
+TC09 | View personal calendar | User must be logged in and registered for events | 1. Log in     2. Navigate to personal calendar page | N/A | Personal calendar with events is   displayed
+TC10 | Filter events in personal calendar | User must be logged in and registered for events | 1. Log in     2. Navigate to personal calendar page     3. Apply filter | Filter criteria | Calendar is updated based on filter
+TC11 | Register for an event | User must be logged in and event must be available for registration | 1. Log in     2. Navigate to events page     3. Select event     4. Click 'Register' | N/A | User is registered for the event
+TC12 | Handle event registration closure | User must be logged in and event must be available for registration | 1. Log in     2. Navigate to events page     3. Select closed event     4. Click 'Register' | N/A | Message indicating registration is   closed is displayed
+TC13 | Cancel event registration | User must be logged in and registered for the event | 1. Log in     2. Navigate to registered events page     3. Select event     4. Click 'Cancel Registration' | N/A | User's registration for the event is   canceled
+TC14 | Handle technical issue during cancellation | User must be logged in and registered for the event | 1. Log in     2. Navigate to registered events page     3. Select event     4. Simulate technical issue     5. Click 'Cancel Registration' | N/A | Error message is displayed
+TC15 | View personal information | User must be logged in | 1. Log in     2. Navigate to personal information page | N/A | User's personal information is   displayed
+TC16 | Update personal information | User must be logged in and viewing personal information | 1. Log in     2. Navigate to personal information page     3. Click 'Edit'     4. Update information     5. Click 'Save' | Updated information | User's personal information is   updated
+TC17 | Share personal story | User must be logged in and have permission to post content | 1. Log in     2. Navigate to 'Share Your Story' page     3. Click 'Create New Story'     4. Enter story details     5. Click 'Publish' | Story details | Story is published and available to   community
+TC18 | Save story as draft | User must be logged in and have permission to post content | 1. Log in     2. Navigate to 'Share Your Story' page     3. Click 'Create New Story'     4. Enter story details     5. Click 'Save as Draft' | Story details | Story is saved as draft |  
+TC19 | Submit new inquiry | User must be logged in | 1. Log in     2. Navigate to inquiries page     3. Click 'Submit New Inquiry'     4. Fill in form     5. Click 'Submit' | Inquiry details | Inquiry is recorded and confirmation   is sent
+TC20 | View past inquiries | User must be logged in | 1. Log in     2. Navigate to inquiries page     3. View past inquiries | N/A | List of past inquiries and statuses   is displayed
 
 
 
