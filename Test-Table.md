@@ -188,7 +188,7 @@ td
         4. Enter response<br>
         5. Click 'Submit Response'
       </td>
-      <td>Response text</td>
+      <td>Response</td>
       <td>Response is saved and inquiry status is updated, and the sender receive the response.</td>
       <td></td>
       <td></td>
@@ -237,7 +237,7 @@ td
         4. Enter information<br>
         5. Click 'Save'
       </td>
-      <td>Subject information (text)</td>
+      <td>Subject information</td>
       <td>Information is saved and displayed on subject page</td>
       <td></td>
       <td></td>
@@ -253,7 +253,7 @@ td
         4. Edit information<br>
         5. Click 'Save'
       </td>
-      <td>Subject information (text)</td>
+      <td>Subject information</td>
       <td>Information is updated and displayed on subject page</td>
       <td></td>
       <td></td>
@@ -394,5 +394,3 @@ td
 
 </body>
 </html>
-
-     
