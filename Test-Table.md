@@ -54,7 +54,6 @@ td
 .xl64
 	{white-space:normal;}
 -->
-</style>
 </head>
 
 <body link=blue vlink=purple>
