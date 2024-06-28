@@ -1,1 +1,1 @@
-<img width="661" alt="design1" src="https://github.com/TzlilMa/Or-community-association/assets/74896694/6ce4d037-cd2f-4f98-9880-e9b9c1325e2a">
+![image](https://github.com/TzlilMa/Or-community-association/assets/74896694/95350631-47f7-4bfa-a8d2-62601734913e)
