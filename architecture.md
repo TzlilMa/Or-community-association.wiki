@@ -1,1 +1,1 @@
-![image](https://github.com/TzlilMa/Or-community-association/assets/74896694/e01b58c4-7058-42ee-aeb3-c9d2d3359307)
+![image](https://github.com/TzlilMa/Or-community-association/assets/74896694/cc5fd0d7-ef98-4e12-87c6-973f510f99a1)
