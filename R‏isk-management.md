@@ -1,5 +1,5 @@
-| Issue                        | Description                                                                                                        |
-| ---------------------------- | -----------------------------------------------------------------------------------------------------------        |
-| Lack of React background     | The need to learn and work with React while working on the project.                                                |
-| Synchronization difficulties | Issues with synchronization due to a team member's military reserve duty.                                          |
-| Design challenges            | Design challenges, especially due to integrating with an existing site's design rather than building from scratch. |
+| Issue                        | Description                                                                                                 | Impact on Team Members                                            | Impact Level  |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | ------------- |
+| Lack of React background     | The need to learn and work with React while working on the project.                                          | Causes delays in development, increased learning curve for tasks  | High          |
+| Synchronization difficulties | Issues with synchronization due to a team member's military reserve duty.                                    | Disrupts project timeline, requires reallocation of tasks         | Medium        |
+| Design challenges            | Design challenges, especially due to integrating with an existing site's design rather than building from scratch. | Frustration among team members, increased workload for designers  | High          |
