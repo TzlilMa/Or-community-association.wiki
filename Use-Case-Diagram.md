@@ -1,1 +1,2 @@
-![use case 2](https://github.com/TzlilMa/Or-community-association/assets/74896694/7edea139-ee00-4fc0-9352-37f6595721b9)
+![image](https://github.com/TzlilMa/Or-community-association/assets/74896694/9d1ba991-807d-4771-95e3-2af7b5f582eb)
+
