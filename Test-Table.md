@@ -160,8 +160,8 @@ td
       </td>
       <td>User must sent inquiry</td>
       <td>List of user's inquiries is displayed</td>
-      <td></td>
-      <td></td>
+      <td>List of user's inquiries is displayed correctly</td>
+      <td>Pass</td>
     </tr>
     <tr>
       <td>2</td>
@@ -174,8 +174,8 @@ td
       </td>
       <td></td>
       <td>Details of the selected inquiry are displayed</td>
-      <td></td>
-      <td></td>
+      <td>Details of the selected inquiry are displayed correctly</td>
+      <td>Pass</td>
     </tr>
     <tr>
       <td>3</td>
@@ -190,8 +190,8 @@ td
       </td>
       <td>Response</td>
       <td>Response is saved and inquiry status is updated, and the sender receive the response.</td>
-      <td></td>
-      <td></td>
+      <td>Response is saved and inquiry status is updated correctly</td>
+      <td>Pass</td>
     </tr>
     <tr>
       <td>4</td>
@@ -206,8 +206,8 @@ td
       </td>
       <td>Event details (title, date, time, description, location)</td>
       <td>Event is added and displayed on calendar</td>
-      <td></td>
-      <td></td>
+      <td>Event is added and displayed on calendar correctly</td>
+      <td>Pass</td>
     </tr>
     <tr>
       <td>5</td>
@@ -223,8 +223,8 @@ td
       </td>
       <td>Event details (title, date, time, description, location)</td>
       <td>Event is updated and changes are reflected on calendar</td>
-      <td></td>
-      <td></td>
+      <td>Event is updated and changes are reflected on calendar correctly</td>
+      <td>Pass</td>
     </tr>
     <tr>
       <td>6</td>
@@ -239,8 +239,8 @@ td
       </td>
       <td>Subject information</td>
       <td>Information is saved and displayed on subject page</td>
-      <td></td>
-      <td></td>
+      <td>Information is saved and displayed on subject page correctly</td>
+      <td>Pass</td>
     </tr>
     <tr>
       <td>7</td>
@@ -255,8 +255,8 @@ td
       </td>
       <td>Subject information</td>
       <td>Information is updated and displayed on subject page</td>
-      <td></td>
-      <td></td>
+      <td>Information is updated and displayed on subject page correctly</td>
+      <td>Pass</td>
     </tr>
     <tr>
       <td>8</td>
@@ -268,8 +268,9 @@ td
       </td>
       <td></td>
       <td>Personal calendar with events is displayed</td>
-      <td></td>
-      <td></td>
+      <td>Personal calendar with events is displayed correctly</td>
+      <td>Pass</td>
+    </tr>
     <tr>
       <td>9</td>
       <td>Register for an event</td>
@@ -282,8 +283,8 @@ td
       </td>
       <td></td>
       <td>User is registered for the event</td>
-      <td></td>
-      <td></td>
+      <td>User is registered for the event correctly</td>
+      <td>Pass</td>
     </tr>
     <tr>
       <td>11</td>
@@ -297,8 +298,8 @@ td
       </td>
       <td></td>
       <td>User is registered for the event and a message will be sent of success, after the registration the event will be on the user's personal calendar</td>
-      <td></td>
-      <td></td>
+      <td>User is registered for the event and a message is sent of success, after the registration the event is on the user's personal calendar</td>
+      <td>Pass</td>
     </tr>
     <tr>
       <td>12</td>
@@ -312,8 +313,8 @@ td
       </td>
       <td></td>
       <td>User's registration for the event is canceled, a message will be sent to the user and the event won't be on their personal calendar</td>
-      <td></td>
-      <td></td>
+      <td>User's registration for the event is canceled, a message is sent to the user and the event is removed from their personal calendar</td>
+      <td>Pass</td>
     </tr>
     <tr>
       <td>13</td>
@@ -325,8 +326,8 @@ td
       </td>
       <td></td>
       <td>User's personal information is displayed</td>
-      <td></td>
-      <td></td>
+      <td>User's personal information is displayed correctly</td>
+      <td>Pass</td>
     </tr>
     <tr>
       <td>14</td>
@@ -341,8 +342,8 @@ td
       </td>
       <td>Updated information</td>
       <td>User's personal information is updated and added to database</td>
-      <td></td>
-      <td></td>
+      <td>User's personal information is updated and added to database correctly</td>
+      <td>Pass</td>
     </tr>
     <tr>
       <td>15</td>
@@ -356,8 +357,8 @@ td
       </td>
       <td>Story details</td>
       <td>Story is published and available to the community in the story page</td>
-      <td></td>
-      <td></td>
+      <td>Story is published and available to the community in the story page correctly</td>
+      <td>Pass</td>
     </tr>
     <tr>
       <td>16</td>
@@ -372,8 +373,8 @@ td
       </td>
       <td>Inquiry details and inquiry subject</td>
       <td>Inquiry is recorded and confirmation is sent</td>
-      <td></td>
-      <td></td>
+      <td>Inquiry is recorded and confirmation is sent correctly</td>
+      <td>Pass</td>
     </tr>
     <tr>
       <td>17</td>
@@ -386,8 +387,8 @@ td
       </td>
       <td></td>
       <td>List of past inquiries and statuses is displayed. Only inquiries of the last 3 months</td>
-      <td></td>
-      <td></td>
+      <td>List of past inquiries and statuses is displayed correctly. Only inquiries of the last 3 months are shown</td>
+      <td>Pass</td>
     </tr>
   </tbody>
 </table>
