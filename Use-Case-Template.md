@@ -515,38 +515,60 @@ The Admin must be logged in to the system.
 
 ---
 
-### 10. Use Case: Add Information on Each Subject
+### 10. Use Case: Add Notifications on Bulletin Board
+**Name:** Add Notifications 
 
-**Name:** Add Information on Each Subject
-
-**Brief Description:** This use case describes how an admin adds information on each subject within the community platform. The system verifies the admin's credentials and updates the subject information in the database.
+**Brief Description:** This use case describes how a manager (admin) can add notifications to the bulletin board to inform users about important updates.
 
 **Actors:**
-- Admin
+- Manager (Admin)
 - System
 
 **Preconditions:**
-
-- The admin must be logged in.
-- The admin has access to the subject management page.
+The user must be Manager (admin).The Manager must be logged in to the system.
 
 **Basic Flow:**
-
-1. The admin navigates to the subject management page.
-2. The admin selects the subject to update.
-3. The admin enters the new information for the subject.
-4. The admin clicks the "Save" button.
-5. The system verifies the input data.
-6. The system updates the subject information in the database.
-7. The system confirms the update and displays the updated information.
+1. Manager navigates to the bulletin board at the homepage.
+2. Manager selects the option to add a new notification.
+3. Manager enters the details of the notification.
+4. Manager submits the notification.
+5. System saves the notification and displays it on the bulletin board.
 
 **Alternate Flows:**
+- Manager decides not to add a notification.
 
 **Exception Flows:**
-
-The system encounters a technical issue while saving changes:
-The system displays a general error message.
+- The system fails to save the notification - an error message will be displayed.
 
 **Post Conditions:**
+- The notification will be saved in the system and displayed on the bulletin board.
 
-- The subject information is updated in the database.
+---
+
+### 11. Use Case: Add Manager Words
+**Name:** Add Manager Words
+
+**Brief Description:** This use case describes how a manager (admin) can add specific information (manager words) to the system for the other users to read.
+
+**Actors:**
+- Manager (Admin)
+- System
+
+**Preconditions:**
+The user must be Manager (admin).The Manager must be logged in to the system.
+
+**Basic Flow:**
+1. Manager navigates to the manager words (week updates) at the home page.
+2. Manager selects the option to add manager words.
+3. Manager enters the new manager words or phrases.
+4. Manager submits the manager words.
+5. System saves the manager words and makes them available for use.
+
+**Alternate Flows:**
+- Manager decides not to add any manager words.
+
+**Exception Flows:**
+- The system fails to save the manager words - an error message will be displayed.
+
+**Post Conditions:**
+- The manager words will be saved in the system and available for other users for read.
